@@ -52,3 +52,4 @@ streamlit run app.py
 
 ## Project Outcome
 Built an interactive data quality platform that identifies data issues, removes duplicate records, calculates quality scores, and stores validated customer records in MySQL.
+
